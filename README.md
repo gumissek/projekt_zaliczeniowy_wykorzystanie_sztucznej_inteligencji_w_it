@@ -1,0 +1,1 @@
+# projekt_zaliczeniowy_wykorzystanie_sztucznej_inteligencji_w_it
